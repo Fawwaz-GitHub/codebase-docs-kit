@@ -1,0 +1,38 @@
+name: Something's wrong
+description: A broken link, a wrong command, a contradiction, or a skill run that produced bad docs.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please don't paste secrets, private code or real client details. Describe them instead.
+        Security problem? Don't use this form; see SECURITY.md.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options:
+        - Guide
+        - Skill (what Claude did)
+        - Template
+        - Example
+        - README or install steps
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File (and line, if you know it)
+      placeholder: skills/codebase-docs/templates/AGENTS.md, line 12
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: skill-run
+    attributes:
+      label: If it was a skill run, what did you ask and what kind of project was it?
+      description: Project type (client work, SaaS, open source, internal tool, library), phase, and your prompt.

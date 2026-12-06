@@ -1,0 +1,21 @@
+name: Suggestion
+description: A missing file type, a clearer explanation, or a better example.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Out of scope for this project (see PROJECT.md): framework-specific starters, a hosted service, a paid tier, and a website.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change or add?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What problem would it solve for you?
+      description: For example, what your agent got wrong, or what you couldn't find.
+    validations:
+      required: true

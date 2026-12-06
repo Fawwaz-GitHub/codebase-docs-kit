@@ -35,8 +35,8 @@ AI coding agents start every session knowing nothing about a project. Whatever i
 Accuracy > Brevity > Ease of setup > Coverage of more file types
 
 ## Success metrics
-- A new user goes from install to a filled-in `PROJECT.md` + `AGENTS.md` in under 5 minutes. TODO: decide how to check this (timed run-through before each release?).
+- A new user goes from install to a filled-in `PROJECT.md` + `AGENTS.md` in under 5 minutes. Checked before each release: install the plugin fresh, run the skill on a scratch repo, and time it.
 - No open issues reporting a wrong command, broken link or contradiction between the guide, skill and templates.
 
 ## Status
-Preparing the first public release (v0.1.0). Repo: https://github.com/Fawwaz-GitHub/codebase-docs-kit
+v0.1.0 released (first public release). Repo: https://github.com/Fawwaz-GitHub/codebase-docs-kit
