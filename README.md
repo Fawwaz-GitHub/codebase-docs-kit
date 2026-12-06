@@ -9,14 +9,14 @@ Works for client work, SaaS, open source, internal tools and libraries. The temp
 **Option A: install as a plugin** (recommended; updates with `/plugin`)
 
 ```text
-/plugin marketplace add TODO: owner/repo
+/plugin marketplace add Fawwaz-GitHub/codebase-docs-kit
 /plugin install codebase-docs@codebase-docs-kit
 ```
 
 **Option B: copy the skill folder**
 
 ```bash
-git clone TODO: repo URL
+git clone https://github.com/Fawwaz-GitHub/codebase-docs-kit.git
 cp -r codebase-docs-kit/skills/codebase-docs ~/.claude/skills/
 ```
 

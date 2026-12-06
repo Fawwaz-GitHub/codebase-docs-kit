@@ -5,6 +5,14 @@
   "author": {
     "name": "Fawwaz"
   },
+  "homepage": "https://github.com/Fawwaz-GitHub/codebase-docs-kit",
+  "repository": "https://github.com/Fawwaz-GitHub/codebase-docs-kit",
   "license": "MIT",
-  "keywords": ["docs", "agents-md", "claude-md", "documentation", "ai-agents"]
+  "keywords": [
+    "docs",
+    "agents-md",
+    "claude-md",
+    "documentation",
+    "ai-agents"
+  ]
 }

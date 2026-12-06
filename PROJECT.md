@@ -39,4 +39,4 @@ Accuracy > Brevity > Ease of setup > Coverage of more file types
 - No open issues reporting a wrong command, broken link or contradiction between the guide, skill and templates.
 
 ## Status
-Preparing the first public release (v0.1.0). Not yet pushed to GitHub. TODO: repo URL once it exists.
+Preparing the first public release (v0.1.0). Repo: https://github.com/Fawwaz-GitHub/codebase-docs-kit
