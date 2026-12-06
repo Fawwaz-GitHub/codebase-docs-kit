@@ -1,0 +1,4 @@
+- Use pnpm. Run `pnpm test:unit`.
+- Components live in src/components/ui.
+- Named exports only.
+- Tests use vitest.

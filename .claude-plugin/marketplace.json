@@ -1,0 +1,14 @@
+{
+  "name": "codebase-docs-kit",
+  "owner": {
+    "name": "Fawwaz"
+  },
+  "plugins": [
+    {
+      "name": "codebase-docs",
+      "source": "./",
+      "description": "Set up, audit and upgrade the Markdown docs that give AI coding agents the context to work on a codebase.",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{ "name": "sunrise-booking", "packageManager": "pnpm@9.12.0",
+  "scripts": { "dev": "next dev", "build": "next build", "test": "vitest run", "db:migrate": "drizzle-kit migrate", "worker": "tsx src/server/jobs/worker.ts" } }
