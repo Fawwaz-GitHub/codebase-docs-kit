@@ -13,7 +13,7 @@ Direct link: https://github.com/Fawwaz-GitHub/codebase-docs-kit/security/advisor
 
 Include the file and line, what could go wrong, and how to reproduce it (for skill behaviour: the prompt and the kind of repo).
 
-You'll get a reply within 7 days. TODO: confirm this response time.
+You'll get a reply within 14 days.
 
 ## Supported versions
 Only the latest release.
