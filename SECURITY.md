@@ -7,7 +7,9 @@ This repo contains Markdown and a Claude skill made of instructions; it runs no 
 - Real personal or client data that ended up in an example.
 
 ## Reporting
-Report privately through GitHub's **Report a vulnerability** (Security tab → Advisories) on this repo. Don't open a public issue. TODO: enable private vulnerability reporting once the repo is on GitHub.
+Report privately through GitHub's **Report a vulnerability** (Security tab → Advisories) on this repo. Don't open a public issue.
+
+Direct link: https://github.com/Fawwaz-GitHub/codebase-docs-kit/security/advisories/new
 
 Include the file and line, what could go wrong, and how to reproduce it (for skill behaviour: the prompt and the kind of repo).
 
