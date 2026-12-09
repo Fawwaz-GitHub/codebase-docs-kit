@@ -4,6 +4,9 @@ All notable changes to this project are listed here. Format: [Keep a Changelog](
 
 ## [Unreleased]
 
+### Added
+- README: "Filled examples by template", a table pointing each template to a filled copy in `examples/`.
+
 ### Changed
 - `selection.md`: every phase table now has a column per project type and a one-line "Why", so per-type rules are cells, not sentences (`DESIGN.md` for libraries, `docs/GLOSSARY.md` for client work, `docs/API.md` for libraries, `GOVERNANCE.md`/`SUPPORT.md` for open source). The rules themselves are unchanged.
 - Labels: "Library / SDK" and "3 — Grow & maintain" (`selection.md`, guide's phase roadmap).

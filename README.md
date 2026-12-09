@@ -44,6 +44,21 @@ Copy the templates you need from [`skills/codebase-docs/templates/`](skills/code
 | [`examples/sunrise-dental/`](examples/sunrise-dental/) | **Phase upgrade**: a client project at handover (clinic booking), with runbooks, security and compliance docs. |
 | [`examples/taskboard-audit/`](examples/taskboard-audit/) | **Audit**: a SaaS repo whose docs contradict the code, and the resulting [`audit_report.md`](examples/taskboard-audit/audit_report.md). |
 
+### Filled examples by template
+
+A filled copy of each template, from the examples above. `taskboard-audit` is left out: its docs are wrong on purpose.
+
+| Template | Example file |
+|---|---|
+| `PROJECT.md` | [`examples/fitzone-booking/PROJECT.md`](examples/fitzone-booking/PROJECT.md) |
+| `AGENTS.md` | [`examples/fitzone-booking/AGENTS.md`](examples/fitzone-booking/AGENTS.md) |
+| `README.md` | [`examples/fitzone-booking/README.md`](examples/fitzone-booking/README.md) |
+| `DESIGN.md` | [`examples/fitzone-booking/DESIGN.md`](examples/fitzone-booking/DESIGN.md) |
+| `ARCHITECTURE.md` | [`examples/fitzone-booking/docs/ARCHITECTURE.md`](examples/fitzone-booking/docs/ARCHITECTURE.md) |
+| `GLOSSARY.md` | [`examples/fitzone-booking/docs/GLOSSARY.md`](examples/fitzone-booking/docs/GLOSSARY.md) |
+| `adr.md` | [`examples/fitzone-booking/docs/decisions/0001-stack-and-hosting.md`](examples/fitzone-booking/docs/decisions/0001-stack-and-hosting.md) |
+| `HANDOVER.md` | [`examples/sunrise-dental/docs/HANDOVER.md`](examples/sunrise-dental/docs/HANDOVER.md) |
+
 ## Contributing
 
 Bug reports and suggestions are welcome as issues; PRs aren't accepted for now. See [CONTRIBUTING.md](CONTRIBUTING.md).
