@@ -5,6 +5,7 @@ All notable changes to this project are listed here. Format: [Keep a Changelog](
 ## [Unreleased]
 
 ### Added
+- `codebase-docs.skill` on every release (the skill folder, zipped), with README steps to download and unzip it, a Claude app line and "Your first 5 minutes".
 - README: Prompt and Files written columns in the Examples table, for each worked example.
 - README: "Filled examples by template", a table pointing each template to a filled copy in `examples/`.
 

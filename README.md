@@ -6,25 +6,54 @@ Works for client work, SaaS, open source, internal tools and libraries. The temp
 
 ## Quickstart (Claude Code)
 
-**Option A: install as a plugin** (recommended; updates with `/plugin`)
+**Option A: download the skill**
+
+1. Download [`codebase-docs.skill`](https://github.com/Fawwaz-GitHub/codebase-docs-kit/releases/latest/download/codebase-docs.skill) from the latest release.
+2. Unzip it into your skills folder:
+
+   ```bash
+   unzip codebase-docs.skill -d ~/.claude/skills/
+   ```
+
+   For one project only, unzip it into that project's `.claude/skills/` instead.
+3. In your project, ask Claude:
+
+   ```text
+   Use the codebase-docs skill to set up the docs for this repo.
+   ```
+
+   It reads the repo, asks a few questions it can't answer from the code (goals, non-goals, phase), and writes the files.
+
+**Option B: install as a plugin** (updates with `/plugin`)
 
 ```text
 /plugin marketplace add Fawwaz-GitHub/codebase-docs-kit
 /plugin install codebase-docs@codebase-docs-kit
 ```
 
-**Option B: copy the skill folder**
+**Option C: copy the skill folder**
 
 ```bash
 git clone https://github.com/Fawwaz-GitHub/codebase-docs-kit.git
 cp -r codebase-docs-kit/skills/codebase-docs ~/.claude/skills/
 ```
 
-For one project only, copy it into that project's `.claude/skills/` instead. Then, in your project, ask Claude: *"Use the codebase-docs skill to set up the docs for this repo."* It reads the repo, asks a few questions it can't answer from the code (goals, non-goals, phase), and writes the files.
+For one project only, copy it into that project's `.claude/skills/` instead.
+
+## Claude app
+
+Download [`codebase-docs.skill`](https://github.com/Fawwaz-GitHub/codebase-docs-kit/releases/latest/download/codebase-docs.skill) and add it as a skill in the Claude app, if your plan or organisation allows custom skills.
 
 ## Not using Claude?
 
-Copy the templates you need from [`skills/codebase-docs/templates/`](skills/codebase-docs/templates/) into your repo and fill them in by hand or with your agent. Start with `PROJECT.md`, then `AGENTS.md`. The [guide](guide/AI_ERA_CODEBASE_DOCS_GUIDE.md) says which files you need for your project type and phase.
+Copy the templates you need from [`skills/codebase-docs/templates/`](skills/codebase-docs/templates/) into your repo and fill them in by hand or with your agent. Start with `PROJECT.md`, then `AGENTS.md`. Then point your tool's own rules file, such as `.cursorrules` or `.github/copilot-instructions.md`, to `AGENTS.md`, the way the [`CLAUDE.md`](skills/codebase-docs/templates/CLAUDE.md) template does. The [guide](guide/AI_ERA_CODEBASE_DOCS_GUIDE.md) says which files you need for your project type and phase.
+
+## Your first 5 minutes
+
+1. `PROJECT.md`: why the project exists, its goals and its non-goals. Write it first: every other file refers back to it.
+2. `AGENTS.md`: the rules and exact commands agents follow.
+3. `CLAUDE.md`: one pointer to `AGENTS.md`, so Claude reads the same rules.
+4. `DESIGN.md`, if the project has a UI.
 
 ## What's in here
 
