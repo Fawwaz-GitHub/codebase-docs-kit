@@ -38,11 +38,13 @@ Copy the templates you need from [`skills/codebase-docs/templates/`](skills/code
 
 ## Examples
 
-| Example | Shows |
-|---|---|
-| [`examples/fitzone-booking/`](examples/fitzone-booking/) | **Set up**: a client project at kickoff (gym class booking), no code yet. |
-| [`examples/sunrise-dental/`](examples/sunrise-dental/) | **Phase upgrade**: a client project at handover (clinic booking), with runbooks, security and compliance docs. |
-| [`examples/taskboard-audit/`](examples/taskboard-audit/) | **Audit**: a SaaS repo whose docs contradict the code, and the resulting [`audit_report.md`](examples/taskboard-audit/audit_report.md). |
+| Example | Shows | Prompt | Files written |
+|---|---|---|---|
+| [`examples/fitzone-booking/`](examples/fitzone-booking/) | **Set up**: a client project at kickoff (gym class booking), no code yet. | Set up the docs for a new client project: class booking for FitZone, a gym chain with 3 branches in Pune. No code yet. | `PROJECT.md`, `README.md`, `AGENTS.md`, `CLAUDE.md`, `DESIGN.md`, `docs/ARCHITECTURE.md`, `docs/DATA.md`, `docs/GLOSSARY.md`, `docs/decisions/0001-stack-and-hosting.md`, `docs/specs/_template.md` |
+| [`examples/sunrise-dental/`](examples/sunrise-dental/) | **Phase upgrade**: a client project at handover (clinic booking), with runbooks, security and compliance docs. | We're handing the clinic booking app over to Sunrise Dental's own team. Get the docs ready for handover. | `docs/HANDOVER.md`, `docs/runbooks/deployment.md`, `docs/runbooks/incident-response.md`, `SECURITY.md`, `CHANGELOG.md`, `docs/COMPLIANCE.md` |
+| [`examples/taskboard-audit/`](examples/taskboard-audit/) | **Audit**: a SaaS repo whose docs contradict the code, and the resulting [`audit_report.md`](examples/taskboard-audit/audit_report.md). | My agents keep running the wrong test commands, putting components in random folders and using the wrong colours. Audit the docs. | `audit_report.md` |
+
+**Prompt** is the kind of one-line request that starts each job. **Files written** are the files the skill created in that run, relative to the example's folder; a phase upgrade also updates files that already exist, such as the status line in `PROJECT.md`.
 
 ### Filled examples by template
 

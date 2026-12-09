@@ -5,6 +5,7 @@ All notable changes to this project are listed here. Format: [Keep a Changelog](
 ## [Unreleased]
 
 ### Added
+- README: Prompt and Files written columns in the Examples table, for each worked example.
 - README: "Filled examples by template", a table pointing each template to a filled copy in `examples/`.
 
 ### Changed
