@@ -166,7 +166,7 @@ Phases are named generically so they fit any project type.
 | **0 — Start** | Contract signed, kickoff | Idea → first commit | First commit | Request approved |
 | **1 — First version** | Building milestones | Building MVP | Building v0.x | Building v1 |
 | **2 — Before real users** | UAT, go-live, handover | Launch, first paying customer | First public release | Rollout to team |
-| **3 — Grow / maintain** | Support retainer, phase 2 contract | Scaling, hiring | Community growth | More teams, more features |
+| **3 — Grow & maintain** | Support retainer, phase 2 contract | Scaling, hiring | Community growth | More teams, more features |
 
 | File | Phase | Requirement |
 |---|---|---|

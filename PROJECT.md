@@ -39,4 +39,4 @@ Accuracy > Brevity > Ease of setup > Coverage of more file types
 - No open issues reporting a wrong command, broken link or contradiction between the guide, skill and templates.
 
 ## Status
-v0.1.0 released (first public release). Repo: https://github.com/Fawwaz-GitHub/codebase-docs-kit
+v0.2.0 released (explicit selection tables with a Why per file; `codebase-docs.skill` attached to every release). v0.1.0 was the first public release. Repo: https://github.com/Fawwaz-GitHub/codebase-docs-kit
