@@ -4,6 +4,8 @@ All notable changes to this project are listed here. Format: [Keep a Changelog](
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-10
+
 ### Added
 - `codebase-docs.skill` on every release (the skill folder, zipped), with README steps to download and unzip it, a Claude app line and "Your first 5 minutes".
 - README: Prompt and Files written columns in the Examples table, for each worked example.
@@ -22,5 +24,6 @@ All notable changes to this project are listed here. Format: [Keep a Changelog](
 - Fictional worked examples: `fitzone-booking` (set up), `sunrise-dental` (phase upgrade), `taskboard-audit` (audit).
 - Issue forms for bug reports and suggestions.
 
-[Unreleased]: https://github.com/Fawwaz-GitHub/codebase-docs-kit/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Fawwaz-GitHub/codebase-docs-kit/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/Fawwaz-GitHub/codebase-docs-kit/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/Fawwaz-GitHub/codebase-docs-kit/releases/tag/v0.1.0

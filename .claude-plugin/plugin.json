@@ -1,6 +1,6 @@
 {
   "name": "codebase-docs",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Set up, audit and upgrade the Markdown docs (PROJECT.md, AGENTS.md, CLAUDE.md, DESIGN.md and more) that give AI coding agents the context to work on a codebase.",
   "author": {
     "name": "Fawwaz"
